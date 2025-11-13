@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuidando da Mente Campina</title>
+    <link rel="stylesheet" href="saudemental2.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1>Cuidando da Mente Campina</h1>
+        <p>Bem-vindo ao Portal de Saúde Mental</p>
+        <p>Cuidar da mente é tão importante quanto cuidar do corpo. Aqui, você encontrará apoio e informações essenciais.</p>
+        <p>"Você é mais forte do que pensa e mais capaz do que imagina." – Desconhecido</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#cadastro">Acesso</a></li>
+            <li><a href="#agendamento">Agendar Consulta</a></li>
+            <li><a href="#clinicas">Clínicas Públicas</a></li>
+            <li><a href="#doencas">Doenças Psicológicas</a></li>
+            <li><a href="#motivacao">Frases Motivacionais</a></li>
+            <li><a href="#autocuidado">Autocuidado</a></li>
+            <li><a href="#saudemental">Saúde Mental e Transtornos Mentais</a></li>
+            <li><a href="#apoio-familiares">Apoio aos Familiares</a></li>
+        </ul>
+    </nav>
+    <section id="diario">
+        <h2>Diário Anônimo</h2>
+        <p>Este é um espaço seguro onde você pode expressar seus sentimentos de forma anônima. Escrever sobre o que está passando pode ajudar no processo de autocuidado.</p>
+        <form id="diaryForm">
+            <textarea id="diaryEntry" rows="5" placeholder="Escreva seus sentimentos aqui..." required></textarea>
+            <button type="submit">Enviar Reflexão</button>
+        </form>
+        <div id="diaryConfirmation"></div>
+    </section>
+
+    <script>
+        // JavaScript para lidar com o envio do Diário Anônimo
+        document.getElementById('diaryForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            document.getElementById('diaryConfirmation').innerText = "Sua reflexão foi enviada com sucesso! Obrigado por compartilhar.";
+            document.getElementById('diaryEntry').value = ""; // Limpa o campo após o envio
+        });
+    </script>
+
+    <section id="cadastro">
+        <h2>Acesso</h2>
+        <form id="registrationForm">
+            <input type="email" id="cadastroEmail" placeholder="Seu Email" required>
+            <input type="password" id="senha" placeholder="Sua Senha" required>
+            <button type="submit">Cadastrar</button>
+        </form>
+        <div id="registrationConfirmation"></div>
+    </section>
+
+    <section id="agendamento">
+        <h2>Agendamento de Consultas</h2>
+        <form id="appointmentForm">
+            <input type="text" id="nome" placeholder="Seu Nome" required>
+            <input type="email" id="email" placeholder="Seu Email" required>
+            <input type="date" id="data" required>
+            <input type="time" id="horario" required>
+            <button type="submit">Agendar</button>
+        </form>
+        <div id="confirmation"></div>
+    </section>
+
+    <section id="clinicas">
+        <h2>Clínicas Públicas</h2>
+        <p>Existem várias clínicas que oferecem apoio psicológico gratuito ou a preços acessíveis. Confira algumas opções:</p>
+        <div class="location-container">
+            <div class="location"><a href="https://www.clinicaviva.com.br" target="_blank">Clinica de Psicologica da UEPB</a> - Universidade Estadual da Paraíba</div>
+            <div class="location"><a href="https://www.clinicasaude.com.br" target="_blank">Ambulatório de Saúde Mental</a> - Rua: Eutécia Vital Ribeiro (Próximo à UEPB)</div>
+            <div class="location"><a href="https://www.clinicacom.br" target="_blank">Serviço-Escola de Psicologia (PMCG)</a> - Av: Juvêncio Arruda</div>
+        </div>
+        <p>Lembre-se, procurar ajuda é um sinal de força!</p>
+    </section>
+
+    <section id="doencas">
+        <h2>Doenças Psicológicas</h2>
+        <p>Conhecer as doenças psicológicas é o primeiro passo para cuidar da saúde mental. Aqui estão algumas das mais comuns:</p>
+        <ul>
+            <li><strong>Transtornos Depressivos:</strong> incluem depressão maior, depressão persistente (distimia) e depressão sazonal. Sintomas incluem tristeza profunda, falta de energia, perda de interesse e alterações no apetite e sono. É uma condição complexa que precisa de acompanhamento especializado.</li>
+            <li><strong>Transtornos Ansiosos:</strong> incluem transtorno de ansiedade generalizada, fobias, transtorno de pânico e transtorno de ansiedade social. Causa medo excessivo, nervosismo e inquietação, muitas vezes acompanhados por sintomas físicos como sudorese, tremores e taquicardia.</li>
+            <li><strong>Transtorno Obsessivo-Compulsivo (TOC):</strong> caracterizado por obsessões e compulsões, como pensamentos indesejados e rituais repetitivos, que interferem no cotidiano.</li>
+            <li><strong>Transtorno Bipolar:</strong> alterna entre episódios de euforia (mania) e depressão profunda, afetando o comportamento, a energia e o humor.</li>
+            <li><strong>Transtornos Alimentares:</strong> incluem anorexia, bulimia e transtorno de compulsão alimentar, que refletem uma relação disfuncional com a comida e a imagem corporal, podendo causar sérios problemas de saúde física e mental.</li>
+            <li><strong>Transtornos Psicóticos:</strong> como esquizofrenia e transtorno delirante. A esquizofrenia, por exemplo, é caracterizada por alucinações, delírios e pensamento desorganizado, afetando o relacionamento e a capacidade de viver independentemente.</li>
+            <p>FISCHER, Marta Luciane; BURDA, Tuany Anna Maciel; ROSANELI, CAROLINE FILLA. O autocuidado para saúde global: um compromisso ético com a coletividade. HOLOS, v. 4, 2022.</p>
+        </ul>
+        <p>Se você ou alguém que você conhece está passando por isso, não hesite em buscar ajuda! Tratar a saúde mental é fundamental para a qualidade de vida.</p>
+    </section>
+
+    <section id="saudemental">
+        <h2>Saúde Mental e Transtornos Mentais</h2>
+        <p>Entender a diferença entre saúde mental e transtornos mentais é essencial. A saúde mental é um estado de bem-estar emocional e psicológico, enquanto os transtornos mentais são condições que prejudicam esse bem-estar.</p>
+        <h3>Existem diferentes tipos de transtornos mentais?</h3>
+        <p>Sim! Existem diferentes tipos e níveis de gravidade, sendo os transtornos depressivos e ansiosos os mais comuns. Mas também há condições mais graves, como os transtornos psicóticos e bipolares, que exigem atenção médica contínua e suporte familiar.</p>
+        <h3>Transtornos Mentais: Tabu Social e Busca por Ajuda</h3>
+        <p>Ainda há um grande tabu sobre o assunto, mas é fundamental quebrar essas barreiras e buscar ajuda sem medo. Cuidar da saúde mental é um ato de coragem e amor-próprio!</p>
+        <p>MURCHO, Nuno; PACHECO, Eusébio; JESUS, Saul Neves de. Transtornos mentais comuns nos Cuidados de Saúde Primários: Um estudo de revisão. Revista portuguesa de enfermagem de saúde mental, n. 15, p. 30-36, 2016.</p>
+    </section>
+
+    <section id="autocuidado">
+        <h2>Autocuidado e Práticas para Saúde Mental</h2>
+        <p>Praticar o autocuidado é fundamental para manter a saúde mental em dia! Aqui vão algumas dicas avançadas:</p>
+        <ul>
+            <li><strong>Exercício físico:</strong> a prática regular libera endorfinas, melhora o humor e reduz a ansiedade. Atividades ao ar livre, como caminhada e ciclismo, também proporcionam contato com a natureza, beneficiando o bem-estar.</li>
+            <li><strong>Técnicas de Respiração e Meditação:</strong> praticar mindfulness e respiração profunda ajuda a reduzir o estresse e a manter o foco no presente, diminuindo os pensamentos negativos.</li>
+            <li><strong>Alimentação Saudável:</strong> uma dieta balanceada é essencial para a saúde mental. Inclua frutas, vegetais e grãos integrais, evitando alimentos processados e açúcar em excesso.</li>
+            <li><strong>Conexões Sociais:</strong> manter contato com amigos e familiares é crucial. O apoio social fortalece as relações e ajuda a lidar melhor com situações difíceis.</li>
+            <li><strong>Limitação de Redes Sociais:</strong> evite o uso excessivo de redes sociais, que podem levar a comparações e sentimentos de inadequação. Estabeleça limites saudáveis para o uso.</li>
+            <li><strong>Consulta com Profissionais de Saúde:</strong> não hesite em procurar um terapeuta ou psicólogo. O tratamento é um ato de autocuidado e pode trazer grandes benefícios.</li>
+        </ul>
+        <p>Fazendo escolhas conscientes para cuidar de si mesmo, você está investindo em sua saúde mental a longo prazo.</p>
+        <p>EU
